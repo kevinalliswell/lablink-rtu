@@ -21,5 +21,9 @@ classifiers = [
     "Topic :: System :: Hardware",
 ]
 
+[project.urls]
+Homepage = "https://github.com/kevinalliswell/lablink-rtu"
+Repository = "https://github.com/kevinalliswell/lablink-rtu"
+
 [tool.setuptools.packages.find]
 where = ["src"]

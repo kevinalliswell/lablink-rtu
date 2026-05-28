@@ -2,6 +2,8 @@
 
 `lablink-rtu` is a business-free Modbus RTU package for lab equipment.
 
+Repository: <https://github.com/kevinalliswell/lablink-rtu>
+
 It owns:
 
 - serial connection setup
