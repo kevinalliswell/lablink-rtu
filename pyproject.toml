@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lablink-rtu"
+version = "0.1.0"
+description = "Independent Modbus RTU communication primitives for lab equipment."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "modbus-tk",
+    "pyserial",
+]
+keywords = ["modbus", "rtu", "serial", "lab", "automation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: System :: Hardware",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
